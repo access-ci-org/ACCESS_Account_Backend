@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.24.1](https://github.com/access-ci-org/ACCESS_Account_Backend/compare/v0.24.0...v0.24.1) (2026-11-30)
+
+
+### Bug Fixes
+
+* only show API docs in debug mode ([c6f8840](https://github.com/access-ci-org/ACCESS_Account_Backend/commit/c6f88402fbe6cfe79379c53b7c7263bd5eac2755))
+
 ## [0.24.0](https://github.com/access-ci-org/ACCESS_Account_Backend/compare/v0.23.1...v0.24.0) (2026-11-13)
 
 

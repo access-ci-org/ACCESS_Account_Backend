@@ -70,7 +70,7 @@ The API will be available at `http://localhost:8000`.
 
 ### API Documentation
 
-Once the server is running, you can access the interactive API documentation:
+When the server is running with `DEBUG=true`, you can access the interactive API documentation (it is disabled otherwise):
 
 - **Swagger UI**: http://localhost:8000/api/docs
 - **ReDoc**: http://localhost:8000/api/redoc

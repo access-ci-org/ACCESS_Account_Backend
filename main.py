@@ -195,8 +195,11 @@ async def lifespan(app: FastAPI):
 app = FastAPI(
     title="ACCESS Account API",
     description="API for ACCESS CI accounts and registration",
-    docs_url="/api/docs",
-    redoc_url="/api/redoc",
+    # The API docs are only for local development; test and production
+    # deployments don't publish them.
+    docs_url="/api/docs" if DEBUG else None,
+    redoc_url="/api/redoc" if DEBUG else None,
+    openapi_url="/openapi.json" if DEBUG else None,
     version="0.1.0",
     lifespan=lifespan,
 )
